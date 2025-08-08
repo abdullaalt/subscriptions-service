@@ -1,0 +1,43 @@
+# Бинарные файлы
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+subscriptions-service
+
+# Папки и файлы сборок
+/bin/
+/build/
+/out/
+
+# Зависимости, которые можно восстановить
+/vendor/
+
+# Файлы настроек IDE и редакторов
+.vscode/
+.idea/
+*.swp
+*~
+
+# Файлы конфигурации окружения (с секретами)
+.env
+.env.local
+.env.*.local
+
+# Логи и временные файлы
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
+
+# Docker файлы, если не нужно отправлять локальные
+docker-compose.override.yml
+
+# MacOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
